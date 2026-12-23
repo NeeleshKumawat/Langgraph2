@@ -1,0 +1,10 @@
+dotenv
+langchain-openai
+langchain
+langchain-core
+langchain-community
+duckduckgo-search
+ddgs
+arxiv
+pymupdf
+wikipedia
